@@ -1,5 +1,5 @@
-#ifndef SynthCoreAFO_H
-    #define SynthCoreAFO_H
+#ifndef SynthCore_H
+    #define SynthCore_H
 
 #include <cmath>
 #include "SQType.h"
