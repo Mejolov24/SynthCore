@@ -1,5 +1,5 @@
-#ifndef AFO_T_H
-    #define AFO_T_H
+#ifndef CORE_T_H
+    #define CORE_T_H
     #include <stdint.h>
     
     #ifndef Q_BIT_TYPE
